@@ -68,21 +68,111 @@ body {
   position: fixed;
   right: -350px;
   /* to move it out of the screen */
-  transition: all 0.3s linear;
-  height: 43.75rem;
-  flex: 1;
-  background-color: rgb(0, 0, 0);
-  margin: 0.95rem;
-  border-radius: 0.45rem;
-  border: 2px solid rgb(63, 62, 62);
+  transition: right 0.3s ease;
+
+  top: 62px;
+  width: 280px;
+  height: 100vh;
+  box-sizing: border-box;
+
+  /* width: 250px; */
+  background-color: #15191f;
+  color: #f3f4f6;
+
+  margin: 0;
+  padding: 0;
+
+  /* margin: 0.95rem;
+  border-radius: 10px; */
+  border: none;
+  border-left: 1px solid #303640;
+
+  /* border: 1px solid #303640; */
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
 }
+
 body:has(#check:checked) .sidebar {
   right: 0;
 }
+
+.sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 8px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  color: #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.sidebar li:hover {
+  background-color: #242a33;
+  color: #ffffff;
+}
+
+/* to remove thr default style of ul */
+.logo-name img {
+  height: 2.5rem;
+}
+/* .logo-name {
+  display: flex;
+  gap: 2rem;
+  height: 4rem;
+  /* position: absolute;
+  top: 0.5rem; 
+  border: 2px solid rgb(46, 45, 45);
+} */
+
+.logo-name {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 75px;
+}
+
+.logo-name img {
+  position: absolute;
+  left: 20px;
+  width: 35px;
+}
+
+.logo-name h2 {
+  margin: 0;
+  color: #faf4f4;
+}
+
+.logo-name-i {
+  position: absolute;
+  right: 20px;
+}
+
+/* .logo-name h2 {
+  color: #ffffff;
+  align-items: center;
+  transform: translateY(2.3px);
+} */
+
 .wel_homebar {
   height: 43.75rem;
   flex: 2;
-  background-color: rgb(218, 217, 236);
+  background-color: rgb(0, 0, 0);
+  /*background image */
+  background-image: url("../images/wel_home-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 .web-name {
   /* display: flex; */
